@@ -64,7 +64,7 @@
     "protractor": "^4.0.14",
     "request": "^2.83.0",
     "wait-on": "2.0.2",
-    "webpack-dev-server": "^2.11.0",
+    "webpack-dev-server": "^6.1.0",
     "yakbak": "^3.0.0"
   }
 }
