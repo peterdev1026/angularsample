@@ -23,7 +23,7 @@
     "build-frontend": "./scripts/build-frontend.js"
   },
   "dependencies": {
-    "@okta/oidc-middleware": "0.0.2",
+    "@okta/oidc-middleware": "6.0.2",
     "@okta/okta-signin-widget": "^2.5.0",
     "angular": "1.6.7",
     "angular-ui-router": "1.0.0-beta.3",
@@ -64,7 +64,7 @@
     "protractor": "^4.0.14",
     "request": "^2.83.0",
     "wait-on": "2.0.2",
-    "webpack-dev-server": "^2.11.0",
+    "webpack-dev-server": "^6.1.0",
     "yakbak": "^3.0.0"
   }
 }
